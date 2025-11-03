@@ -1,0 +1,11 @@
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\bin\Debug\ReadQRCodeFromScanner.exe.config
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\bin\Debug\ReadQRCodeFromScanner.exe
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\bin\Debug\ReadQRCodeFromScanner.pdb
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.csproj.AssemblyReference.cache
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.Properties.Resources.resources
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.csproj.GenerateResource.cache
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.csproj.CoreCompileInputs.cache
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.exe
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.pdb
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.FrmHistoryQuery.resources
+E:\2025\2025001_丝母丝杆装配机\读取扫码枪二维码\ReadQRCodeFromScanner\ReadQRCodeFromScanner\obj\Debug\ReadQRCodeFromScanner.FrmMain.resources

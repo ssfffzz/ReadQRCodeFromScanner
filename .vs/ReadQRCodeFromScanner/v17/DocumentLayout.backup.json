@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\2.\u6570\u636E\u5C42\\sqldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\2.\u6570\u636E\u5C42\\sqldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\3.\u901A\u4FE1\u5C42\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\3.\u901A\u4FE1\u5C42\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmhistoryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmhistoryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmhistoryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmhistoryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\4.\u5B9E\u4F53\u5E93\\qrcodedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\4.\u5B9E\u4F53\u5E93\\qrcodedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\1.\u754C\u9762\u5C42\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|e:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\readqrcodefromscanner\\readqrcodefromscanner\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A0E34976-C427-4CF1-A9AC-682CA634F093}|ReadQRCodeFromScanner\\ReadQRCodeFromScanner.csproj|solutionrelative:readqrcodefromscanner\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmHistoryQuery.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:12:25.867Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SqlHelper.cs",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\3.\u901A\u4FE1\u5C42\\SqlHelper.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\3.\u901A\u4FE1\u5C42\\SqlHelper.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\3.\u901A\u4FE1\u5C42\\SqlHelper.cs",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\3.\u901A\u4FE1\u5C42\\SqlHelper.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAEwBkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:07:32.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SqlDataService.cs",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\2.\u6570\u636E\u5C42\\SqlDataService.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\2.\u6570\u636E\u5C42\\SqlDataService.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\2.\u6570\u636E\u5C42\\SqlDataService.cs",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\2.\u6570\u636E\u5C42\\SqlDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:07:20.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs*",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T01:52:27.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs [\u8BBE\u8BA1]*",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.cs [\u8BBE\u8BA1]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T01:51:52.216Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmHistoryQuery.cs",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmHistoryQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:41:50.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QRCodeData.cs",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\4.\u5B9E\u4F53\u5E93\\QRCodeData.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\4.\u5B9E\u4F53\u5E93\\QRCodeData.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\4.\u5B9E\u4F53\u5E93\\QRCodeData.cs",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\4.\u5B9E\u4F53\u5E93\\QRCodeData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:25:40.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmMain.Designer.cs",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.Designer.cs",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.Designer.cs",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.Designer.cs*",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\1.\u754C\u9762\u5C42\\FrmMain.Designer.cs*",
+              "ViewState": "AgIAACgAAAAAAAAAAAASwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T01:52:39.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\App.config",
+              "RelativeDocumentMoniker": "ReadQRCodeFromScanner\\App.config",
+              "ToolTip": "E:\\2025\\2025001_\u4E1D\u6BCD\u4E1D\u6746\u88C5\u914D\u673A\\\u8BFB\u53D6\u626B\u7801\u67AA\u4E8C\u7EF4\u7801\\ReadQRCodeFromScanner\\ReadQRCodeFromScanner\\App.config",
+              "RelativeToolTip": "ReadQRCodeFromScanner\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-03T02:11:10.7Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

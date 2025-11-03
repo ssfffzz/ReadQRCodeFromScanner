@@ -1,0 +1,73 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using thinger.HeatingControlProject;
+
+namespace ReadQRCodeFromScanner
+{
+    public partial class FrmHistoryQuery : Form
+    {
+        #region 无边框拖动 
+        private Point mPoint;
+        private void panel1_MouseDown(object sender, MouseEventArgs e)
+        {
+            mPoint = new Point(e.X, e.Y);
+        }
+
+        private void panel1_MouseMove(object sender, MouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Left)
+            {
+                this.Location = new Point(this.Location.X + e.X - mPoint.X, this.Location.Y + e.Y - mPoint.Y);
+            }
+        }
+        #endregion
+        public FrmHistoryQuery()
+        {
+            InitializeComponent();
+        }
+        private void dataGridView1_RowPostPaint(object sender, DataGridViewRowPostPaintEventArgs e)
+        {
+            DataGridViewHelper.DgvRowPostPaint(dgv_DataList, e);  //显示行号
+        }
+
+        private SqlDataService sqlDataService = new SqlDataService();
+        private void button1_Click(object sender, EventArgs e)
+        {
+            //判断一下选择的开始和结束时间
+            TimeSpan timeSpan = this.dpt_Stop.Value - this.dpt_Start.Value;
+            if (timeSpan.TotalSeconds < 0)
+            {
+                MessageBox.Show("选择的时间错误，请重新选择", "错误提示");
+                return;
+            }
+            try
+            {
+                DataSet ds = sqlDataService.GetActualDataByTime(this.dpt_Start.Value, this.dpt_Stop.Value);
+                if (ds.Tables.Count > 0 && ds.Tables[0].Rows.Count > 0)
+                {
+                    this.dgv_DataList.DataSource = null;
+
+                    this.dgv_DataList.DataSource = ds.Tables[0];
+                }
+                else
+                    MessageBox.Show("在这个时间段内没有查询到数据", "查询提示");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("数据查询错误，原因" + ex.Message, "错误提示");
+            }
+        }
+
+        private void btn_Close_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+    }
+}
