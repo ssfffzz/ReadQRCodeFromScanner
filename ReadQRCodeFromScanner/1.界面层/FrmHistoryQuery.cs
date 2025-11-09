@@ -31,6 +31,8 @@ namespace ReadQRCodeFromScanner
         public FrmHistoryQuery()
         {
             InitializeComponent();
+            //禁止dgv自动生成列
+            this.dgv_DataList.AutoGenerateColumns= false;
         }
         private void dataGridView1_RowPostPaint(object sender, DataGridViewRowPostPaintEventArgs e)
         {
@@ -38,6 +40,18 @@ namespace ReadQRCodeFromScanner
         }
 
         private SqlDataService sqlDataService = new SqlDataService();
+        List<QRCodeData> QRCodeData = null;
+
+        private void FrmHistoryQuery_Load(object sender, EventArgs e)
+        {
+            this.QRCodeData = sqlDataService.GetAdminList();
+            if (this.QRCodeData != null)
+            {
+                this.dgv_DataList.DataSource = null;
+                this.dgv_DataList.DataSource = QRCodeData;
+            }
+
+        }
         private void button1_Click(object sender, EventArgs e)
         {
             //判断一下选择的开始和结束时间
@@ -69,5 +83,7 @@ namespace ReadQRCodeFromScanner
         {
             this.Close();
         }
+
+      
     }
 }

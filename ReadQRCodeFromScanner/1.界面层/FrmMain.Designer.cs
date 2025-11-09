@@ -37,7 +37,7 @@
             // label1
             // 
             this.label1.Font = new System.Drawing.Font("宋体", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label1.Location = new System.Drawing.Point(50, 68);
+            this.label1.Location = new System.Drawing.Point(50, 57);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(245, 59);
             this.label1.TabIndex = 0;
@@ -49,16 +49,16 @@
             this.txtQRCode.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
             this.txtQRCode.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtQRCode.Font = new System.Drawing.Font("宋体", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.txtQRCode.Location = new System.Drawing.Point(56, 136);
+            this.txtQRCode.Location = new System.Drawing.Point(56, 125);
             this.txtQRCode.Multiline = true;
             this.txtQRCode.Name = "txtQRCode";
-            this.txtQRCode.Size = new System.Drawing.Size(710, 197);
+            this.txtQRCode.Size = new System.Drawing.Size(710, 222);
             this.txtQRCode.TabIndex = 2;
             // 
             // btnQuery
             // 
-            this.btnQuery.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btnQuery.Location = new System.Drawing.Point(624, 380);
+            this.btnQuery.Font = new System.Drawing.Font("宋体", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.btnQuery.Location = new System.Drawing.Point(624, 67);
             this.btnQuery.Name = "btnQuery";
             this.btnQuery.Size = new System.Drawing.Size(142, 49);
             this.btnQuery.TabIndex = 3;
@@ -70,11 +70,12 @@
             // 
             this.btnExit.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnExit.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnExit.Image = global::ReadQRCodeFromScanner.Properties.Resources.Exit;
-            this.btnExit.Location = new System.Drawing.Point(670, 29);
+            this.btnExit.Font = new System.Drawing.Font("宋体", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.btnExit.Location = new System.Drawing.Point(624, 369);
             this.btnExit.Name = "btnExit";
-            this.btnExit.Size = new System.Drawing.Size(100, 38);
+            this.btnExit.Size = new System.Drawing.Size(142, 50);
             this.btnExit.TabIndex = 4;
+            this.btnExit.Text = "退出系统";
             this.btnExit.UseVisualStyleBackColor = true;
             this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
             // 

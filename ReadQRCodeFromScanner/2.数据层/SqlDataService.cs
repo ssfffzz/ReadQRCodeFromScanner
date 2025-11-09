@@ -44,5 +44,23 @@ namespace thinger.HeatingControlProject
             };
             return SqlHelper.GetDataSet(sql, null, sqlParameter);
         }
+
+        //查询显示所有的用户对象数据
+        public List<QRCodeData> GetAdminList()
+        {
+            string sql = "select InsertTime, ScandataString from Scandata";
+            SqlDataReader reader = SqlHelper.ExecuteReader(sql);
+            List<QRCodeData> QRCodeData = new List<QRCodeData>();
+            while (reader.Read())
+            {
+                QRCodeData.Add(new QRCodeData()
+                {
+                    InsertTime = Convert.ToDateTime( reader["InsertTime"]),
+                    ScandataString = reader["ScandataString"].ToString()
+                });
+            }
+            reader.Close();
+            return QRCodeData;
+        }
     }
 }

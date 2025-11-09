@@ -132,7 +132,6 @@ namespace ReadQRCodeFromScanner
             catch (Exception ex)
             {
                 throw new Exception("读取二维码失败失败" + ex.Message);
-
             }
         }
 
@@ -142,7 +141,5 @@ namespace ReadQRCodeFromScanner
             FrmHistoryQuery frmHistoryQuery = new FrmHistoryQuery();
             frmHistoryQuery.ShowDialog();
         }
-
-
     }
 }

@@ -8,6 +8,7 @@ namespace ReadQRCodeFromScanner
 {
     public class QRCodeData
     {
+        public DateTime InsertTime { get; set; }
         public string ScandataString { get; set; }
 
     }
