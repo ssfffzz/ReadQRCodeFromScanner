@@ -37,9 +37,9 @@
             this.label2 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.dgv_DataList = new System.Windows.Forms.DataGridView();
-            this.btn_Close = new System.Windows.Forms.Button();
             this.InsertTime = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ScandataString = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.btn_Close = new System.Windows.Forms.Button();
             this.dpt_Start = new System.Windows.Forms.DateTimePicker();
             this.dpt_Stop = new System.Windows.Forms.DateTimePicker();
             ((System.ComponentModel.ISupportInitialize)(this.dgv_DataList)).BeginInit();
@@ -83,12 +83,12 @@
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
             this.dgv_DataList.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgv_DataList.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
             dataGridViewCellStyle2.Font = new System.Drawing.Font("宋体", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
             this.dgv_DataList.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dgv_DataList.ColumnHeadersHeight = 35;
@@ -126,17 +126,6 @@
             this.dgv_DataList.TabIndex = 17;
             this.dgv_DataList.RowPostPaint += new System.Windows.Forms.DataGridViewRowPostPaintEventHandler(this.dataGridView1_RowPostPaint);
             // 
-            // btn_Close
-            // 
-            this.btn_Close.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btn_Close.Location = new System.Drawing.Point(622, 388);
-            this.btn_Close.Name = "btn_Close";
-            this.btn_Close.Size = new System.Drawing.Size(141, 50);
-            this.btn_Close.TabIndex = 18;
-            this.btn_Close.Text = "返回";
-            this.btn_Close.UseVisualStyleBackColor = true;
-            this.btn_Close.Click += new System.EventHandler(this.btn_Close_Click);
-            // 
             // InsertTime
             // 
             this.InsertTime.DataPropertyName = "InsertTime";
@@ -152,6 +141,17 @@
             this.ScandataString.HeaderText = "二维码内容";
             this.ScandataString.Name = "ScandataString";
             this.ScandataString.ReadOnly = true;
+            // 
+            // btn_Close
+            // 
+            this.btn_Close.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.btn_Close.Location = new System.Drawing.Point(622, 388);
+            this.btn_Close.Name = "btn_Close";
+            this.btn_Close.Size = new System.Drawing.Size(141, 50);
+            this.btn_Close.TabIndex = 18;
+            this.btn_Close.Text = "返回";
+            this.btn_Close.UseVisualStyleBackColor = true;
+            this.btn_Close.Click += new System.EventHandler(this.btn_Close_Click);
             // 
             // dpt_Start
             // 

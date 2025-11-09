@@ -33,6 +33,9 @@ namespace ReadQRCodeFromScanner
             InitializeComponent();
             //禁止dgv自动生成列
             this.dgv_DataList.AutoGenerateColumns= false;
+            //初始化时间控件
+            this.dpt_Start.Value = DateTime.Now.AddHours(-2.0);
+            this.dpt_Stop.Value = DateTime.Now;
         }
         private void dataGridView1_RowPostPaint(object sender, DataGridViewRowPostPaintEventArgs e)
         {
